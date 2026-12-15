@@ -1,3 +1,15 @@
+# v5.0.1 (Tue Dec 15 2026)
+
+#### 🐛 Bug Fix
+
+- Rename highReliablity16 to highReliability16 [#130](https://github.com/Infineon/Infineon-Icons/pull/130) ([@tishoyanchev](https://github.com/tishoyanchev))
+
+#### Authors: 1
+
+- Tisho Yanchev ([@tishoyanchev](https://github.com/tishoyanchev))
+
+---
+
 # v5.0.0 (Fri Oct 23 2026)
 
 #### 💥 Breaking Change
