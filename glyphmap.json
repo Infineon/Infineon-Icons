@@ -751,10 +751,6 @@
     "codepoint": 59838,
     "hash": "f8d0835c15d6ab53f7f0e34f83d9767ccc1d038e27d3209c2b22241cbd46a428"
   },
-  "high-reliablity": {
-    "codepoint": 59839,
-    "hash": "33eed9c783ffb37be0d4211924aba5e993b1afbb1fd25a02a3237cd804517dd5"
-  },
   "history": {
     "codepoint": 59840,
     "hash": "1e2e49733c87c7a63301d00dc863de03eb7b51184fe108ecd44e5af386c69f4c"
@@ -1766,5 +1762,9 @@
   "wallet": {
     "codepoint": 60185,
     "hash": "8f5aa8afb8418cd01b1d11e60ff512ea2cf5fc20fb399fac47638536148c4d6c"
+  },
+  "high-reliability": {
+    "codepoint": 60186,
+    "hash": "33eed9c783ffb37be0d4211924aba5e993b1afbb1fd25a02a3237cd804517dd5"
   }
 }
